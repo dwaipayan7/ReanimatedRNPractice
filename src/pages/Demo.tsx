@@ -11,7 +11,7 @@ import {
 } from '@giphy/react-native-sdk'
 
 
-GiphySDK.configure({ apiKey: 'W6eUDnsq5BQuwBYNXGeqrA9GHNeUNJ60' })
+GiphySDK.configure({ apiKey: '' })
 
 
 export default function Demo() {
